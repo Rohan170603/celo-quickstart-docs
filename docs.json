@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Celo Quickstart",
   "colors": {
-    "primary": "#35D07F",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#FBCC5C",
+    "light": "#FDE68A",
+    "dark": "#F5B700"
   },
   "favicon": "/favicon.svg",
   "navigation": {
